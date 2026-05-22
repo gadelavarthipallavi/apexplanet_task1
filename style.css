@@ -1,0 +1,1033 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+/* =========================
+   SMOOTH SCROLL
+========================= */
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f4f4;
+    color:#222;
+    transition:0.5s;
+    overflow-x:hidden;
+}
+
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:linear-gradient(to right,#1e3c72,#2a5298);
+    padding:20px 40px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:700;
+}
+
+
+
+/* =========================
+   NAV LINKS
+========================= */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:500;
+    position:relative;
+    transition:0.3s;
+}
+
+
+
+/* NAVBAR HOVER LINE */
+
+nav ul li a::after{
+
+    content:'';
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0%;
+
+    height:2px;
+
+    background:yellow;
+
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+    padding:12px 28px;
+    border:none;
+    background:#1e3c72;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    background:black;
+    transform:translateY(-4px);
+}
+
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:90vh;
+    padding:80px;
+    gap:50px;
+
+    background:
+    linear-gradient(to right,#eef2ff,#ffffff);
+}
+
+
+
+/* =========================
+   HERO TEXT
+========================= */
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h2{
+    font-size:58px;
+    margin-bottom:20px;
+    color:#1e3c72;
+}
+
+.hero-text h3{
+    font-size:32px;
+    margin-bottom:20px;
+    color:#444;
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.hero-image img{
+    width:370px;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.25);
+
+    animation:float 3s infinite ease-in-out;
+}
+
+
+
+/* =========================
+   FLOAT ANIMATION
+========================= */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+    color:#1e3c72;
+}
+
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.features{
+    padding:80px 40px;
+    background:#f9f9f9;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+}
+
+
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+
+    box-shadow:
+    0 0 15px rgba(0,0,0,0.15);
+
+    transition:0.4s;
+}
+
+.card:hover{
+
+    transform:
+    translateY(-12px)
+    scale(1.03);
+
+    background:#1e3c72;
+    color:white;
+}
+
+
+
+/* =========================
+   MEDIA SECTION
+========================= */
+
+.media{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.media h2{
+    font-size:42px;
+    margin-bottom:40px;
+    color:#1e3c72;
+}
+
+
+
+/* =========================
+   VIDEO
+========================= */
+
+video{
+    border-radius:15px;
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.25);
+}
+
+
+
+/* =========================
+   AUDIO
+========================= */
+
+audio{
+    margin-top:20px;
+}
+
+
+
+/* =========================
+   IFRAME
+========================= */
+
+iframe{
+    margin-top:30px;
+    border-radius:15px;
+}
+
+
+
+/* =========================
+   FORM SECTION
+========================= */
+
+.form-section{
+    padding:70px 20px;
+}
+
+
+
+/* =========================
+   FORM
+========================= */
+
+form{
+
+    width:500px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 0 20px rgba(0,0,0,0.15);
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+
+
+/* =========================
+   INPUTS
+========================= */
+
+input,
+textarea,
+select{
+
+    padding:14px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+
+
+/* =========================
+   INPUT FOCUS
+========================= */
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    outline:none;
+
+    border-color:#1e3c72;
+
+    box-shadow:
+    0 0 5px rgba(30,60,114,0.4);
+}
+
+
+
+/* =========================
+   TABLE
+========================= */
+
+table{
+    width:90%;
+    margin:auto;
+    margin-top:40px;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    box-shadow:
+    0 0 15px rgba(0,0,0,0.15);
+}
+
+
+
+/* TABLE HEADERS */
+
+th{
+    background:#1e3c72;
+    color:white;
+}
+
+
+
+/* TABLE CELLS */
+
+th,
+td{
+    padding:15px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+
+
+/* TABLE ROW HOVER */
+
+tr:hover{
+    background:#f2f2f2;
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark{
+    background:#111;
+    color:white;
+}
+
+
+
+/* DARK HEADER */
+
+.dark header{
+    background:#000;
+}
+
+
+
+/* DARK HERO */
+
+.dark .hero{
+    background:#111;
+}
+
+
+
+/* DARK CARDS */
+
+.dark .card{
+    background:#222;
+    color:white;
+}
+
+
+
+/* DARK FORM */
+
+.dark form{
+    background:#222;
+}
+
+
+
+/* DARK INPUTS */
+
+.dark input,
+.dark textarea,
+.dark select{
+    background:#333;
+    color:white;
+    border:1px solid #555;
+}
+
+
+
+/* DARK TABLE */
+
+.dark table{
+    background:#222;
+    color:white;
+}
+
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding:40px;
+    }
+
+    .hero-text{
+        width:100%;
+    }
+
+    .hero-text h2{
+        font-size:40px;
+    }
+
+    .hero-text h3{
+        font-size:24px;
+    }
+
+    .hero-image img{
+        width:250px;
+        margin-top:30px;
+    }
+
+    form{
+        width:95%;
+    }
+
+    iframe{
+        width:100%;
+        height:250px;
+    }
+
+    video{
+        width:100%;
+    }
+
+    table{
+        width:100%;
+        font-size:14px;
+    }
+}
+    box-sizing:border-box;
+}
+
+
+
+/* BODY */
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    color:#222;
+    transition:0.5s;
+    overflow-x:hidden;
+}
+
+
+
+/* HEADER */
+
+header{
+    background:linear-gradient(to right,#1e3c72,#2a5298);
+    padding:20px 40px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+}
+
+
+
+/* NAVBAR */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+
+/* LOGO */
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+}
+
+
+
+/* NAV LINKS */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+
+
+/* BUTTON */
+
+button{
+    padding:12px 28px;
+    border:none;
+    background:#1e3c72;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#000;
+    transform:translateY(-3px);
+}
+
+
+
+/* HERO SECTION */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:90vh;
+    padding:80px;
+    background:linear-gradient(to right,#eef2ff,#ffffff);
+    gap:50px;
+}
+
+
+/* HERO TEXT */
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h2{
+    font-size:55px;
+    margin-bottom:20px;
+    color:#1e3c72;
+}
+
+.hero-text h3{
+    font-size:30px;
+    margin-bottom:20px;
+    color:#444;
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+
+
+/* HERO IMAGE */
+
+.hero-image img{
+    width:350px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    animation:float 3s infinite ease-in-out;
+}
+
+
+
+/* FLOAT ANIMATION */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+
+
+/* FEATURES SECTION */
+
+.features{
+    padding:70px 40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    background:#f9f9f9;
+}
+
+
+
+/* CARDS */
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#1e3c72;
+    color:white;
+}
+
+
+
+/* MEDIA SECTION */
+
+.media{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.media h2{
+    font-size:40px;
+    margin-bottom:30px;
+    color:#1e3c72;
+}
+
+
+
+/* VIDEO */
+
+video{
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+
+
+/* AUDIO */
+
+audio{
+    margin-top:20px;
+}
+
+
+
+/* IFRAME */
+
+iframe{
+    margin-top:30px;
+    border-radius:15px;
+}
+
+
+
+/* FORM SECTION */
+
+.form-section{
+    padding:60px 20px;
+}
+
+
+
+/* FORM */
+
+form{
+    width:500px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.15);
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+
+
+/* INPUTS */
+
+input,
+textarea,
+select{
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+
+
+/* INPUT FOCUS */
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    border-color:#1e3c72;
+    box-shadow:0 0 5px rgba(30,60,114,0.5);
+}
+
+
+
+/* TABLE */
+
+table{
+    width:90%;
+    margin:auto;
+    border-collapse:collapse;
+    margin-top:40px;
+}
+
+table,
+th,
+td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#1e3c72;
+    color:white;
+}
+
+th,
+td{
+    padding:15px;
+    text-align:center;
+}
+
+
+
+/* FOOTER */
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+
+
+/* DARK MODE */
+
+.dark{
+    background:#111;
+    color:white;
+}
+
+
+
+/* DARK MODE HERO */
+
+.dark .hero{
+    background:#111;
+}
+
+
+
+/* DARK MODE CARDS */
+
+.dark .card{
+    background:#222;
+    color:white;
+}
+
+
+
+/* DARK MODE FORM */
+
+.dark form{
+    background:#222;
+}
+
+
+
+/* DARK MODE TABLE */
+
+.dark table{
+    color:white;
+}
+
+
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding:30px;
+    }
+
+    .hero-text{
+        width:100%;
+    }
+
+    .hero-text h2{
+        font-size:40px;
+    }
+
+    .hero-text h3{
+        font-size:24px;
+    }
+
+    .hero-image img{
+        width:250px;
+        margin-top:30px;
+    }
+
+    form{
+        width:95%;
+    }
+
+    iframe{
+        width:100%;
+        height:250px;
+    }
+
+    video{
+        width:100%;
+    }
+
+    table{
+        width:100%;
+        font-size:14px;
+    }
+}

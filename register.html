@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Register Student</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <section class="form-section">
+
+        <h2>Student Registration Form</h2>
+
+        <form action="insert.php" method="POST">
+
+            <input type="text"
+                name="name"
+                placeholder="Enter Name"
+                required>
+
+            <input type="text"
+                name="rollno"
+                placeholder="Roll Number"
+                required>
+
+            <input type="email"
+                name="email"
+                placeholder="Email"
+                required>
+
+            <select name="department">
+
+                <option>CSE</option>
+
+                <option>ECE</option>
+
+                <option>EEE</option>
+
+                <option>MECH</option>
+
+            </select>
+
+
+
+            <!-- RADIO BUTTONS -->
+
+            <div>
+
+                <label>
+
+                    <input type="radio"
+                        name="gender"
+                        value="Male">
+
+                    Male
+
+                </label>
+
+                <label>
+
+                    <input type="radio"
+                        name="gender"
+                        value="Female">
+
+                    Female
+
+                </label>
+
+            </div>
+
+
+
+            <!-- CHECKBOX -->
+
+            <div>
+
+                <label>
+
+                    <input type="checkbox" required>
+
+                    Accept Terms
+
+                </label>
+
+            </div>
+
+
+
+            <textarea
+                name="message"
+                placeholder="Student Details">
+            </textarea>
+
+
+
+            <button type="submit">
+                Register Student
+            </button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>
